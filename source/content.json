@@ -2313,36 +2313,6 @@
             },
             {
               "tag": "li",
-              "text": "[AAAI-27] Li, C., He, Q., Rusu, D.N., Sultan, R.I., Lavrova, A., Doemer, A., Mellon, E.A., Zhu, D. and Thind, K.S. PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation.",
-              "html": "<p>[AAAI-27] Li, C., He, Q., Rusu, D.N., Sultan, R.I., Lavrova, A., Doemer, A., Mellon, E.A., Zhu, D. and Thind, K.S. <a href=\"https://arxiv.org/abs/2612.35931\">PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[AAAI-27] Sarker, A., Sultan, R.I., Zhu, H., Zhu, D. and Khanduri, P. Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization.",
-              "html": "<p>[AAAI-27] Sarker, A., Sultan, R.I., Zhu, H., Zhu, D. and Khanduri, P. <a href=\"https://arxiv.org/abs/2608.29924\">Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[NeurIPS-26] Sarker, A., Shah, N., Sultan, R.I., Jang, R., Zhu, D. and Khanduri, P. Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models.",
-              "html": "<p>[NeurIPS-26] Sarker, A., Shah, N., Sultan, R.I., Jang, R., Zhu, D. and Khanduri, P. <a href=\"https://arxiv.org/abs/2608.29996\">Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[Medical Physics-26] Li, C., Rusu, D.N., Sultan, R.I., Bagher-Ebadian, H., Doemer, A., Zhu, D., Parikh, P.J. and Thind, K. Cross-Fraction Prior Learning for Scalable Organ-at-Risk Segmentation in Abdominal MR-Guided Radiotherapy.",
-              "html": "<p>[Medical Physics-26] Li, C., Rusu, D.N., Sultan, R.I., Bagher-Ebadian, H., Doemer, A., Zhu, D., Parikh, P.J. and Thind, K. <a href=\"https://pubmed.ncbi.nlm.nih.gov/42725420/\">Cross-Fraction Prior Learning for Scalable Organ-at-Risk Segmentation in Abdominal MR-Guided Radiotherapy</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[AIME-26] Mgboh, U., Sultan, R.I., Kim, J., Thind, K. and Zhu, D. Robustness of Transformer-Based Fluence Map Prediction Under Clinically Realistic Perturbations.",
-              "html": "<p>[AIME-26] Mgboh, U., Sultan, R.I., Kim, J., Thind, K. and Zhu, D. <a href=\"https://arxiv.org/abs/2605.00904\">Robustness of Transformer-Based Fluence Map Prediction Under Clinically Realistic Perturbations</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
               "text": "[Preprint-26] Zhu, H., Zade, S.Z., Sultan, R.I., Pan, D., Ross, A. and Zhu, D. BOS Summary: The First Token Matters.",
               "html": "<p>[Preprint-26] Zhu, H., Zade, S.Z., Sultan, R.I., Pan, D., Ross, A. and Zhu, D. <a href=\"https://arxiv.org/abs/2611.23508\">BOS Summary: The First Token Matters</a>.</p>",
               "source": "https://dongxiaozhu.github.io/publications.html"

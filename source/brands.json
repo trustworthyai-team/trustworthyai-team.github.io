@@ -148,22 +148,10 @@
     "sourcePage": "https://www.aapm.org/",
     "sourceAsset": "https://www.aapm.org/images/aapm_Q42014.png"
   },
-  "AIME-2026": {
-    "name": "International Conference on Artificial Intelligence in Medicine 2026",
-    "image": "assets/images/venue-aime-2026.webp",
-    "sourcePage": "https://aime26.aimedicine.info/",
-    "sourceAsset": "https://aime26.aimedicine.info/wp-content/uploads/2025/10/logo-NEW-1024x343.png"
-  },
   "Preprint": {
     "name": "arXiv preprint repository",
     "image": "assets/images/venue-arxiv.webp",
     "sourcePage": "https://info.arxiv.org/brand/logos.html",
     "sourceAsset": "https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg"
-  },
-  "ICML": {
-    "name": "International Conference on Machine Learning",
-    "image": "assets/images/venue-advml-icml.webp",
-    "sourcePage": "https://icml.cc/",
-    "sourceAsset": "https://icml.cc/static/core/img/ICML-logo.svg"
   }
 }
