@@ -2470,6 +2470,41 @@
               "tag": "li",
               "text": "Li, X, Li, X, Pan,D and Zhu, D. (2021) Improving adversarial robustness via probabilistically compact loss with logit constraints. In the proceedings of Thirty-Five AAAI Conference on Artificial Intelligence (AAAI-21), virtual conference. Code",
               "html": "<p dir=\"ltr\" role=\"presentation\" class=\"zfr3Q CDt4Ke \" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc \" style=\"\">Li, X, Li, X, Pan,D and Zhu, D. (2021) </span><a class=\"XqQF9c\" href=\"https://arxiv.org/pdf/2012.07688\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\"><span class=\"C9DxTc aw5Odc \" style=\"text-decoration: underline;\">Improving adversarial robustness via probabilistically compact loss with logit constraints</span></a><span class=\"C9DxTc \" style=\"\">. In the proceedings of Thirty-Five AAAI Conference on Artificial Intelligence (AAAI-21), virtual conference. Code</span></p>"
+            },
+            {
+              "tag": "li",
+              "text": "[AAAI-27] Li, C., He, Q., Rusu, D.N., Sultan, R.I., Lavrova, A., Doemer, A., Mellon, E.A., Zhu, D. and Thind, K.S. PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation.",
+              "title": "PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation",
+              "html": "<p>[AAAI-27] Li, C., He, Q., Rusu, D.N., Sultan, R.I., Lavrova, A., Doemer, A., Mellon, E.A., Zhu, D. and Thind, K.S. PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation.</p>",
+              "source": "https://dongxiaozhu.github.io/publications.html"
+            },
+            {
+              "tag": "li",
+              "text": "[AAAI-27] Sarker, A., Sultan, R.I., Zhu, H., Zhu, D. and Khanduri, P. Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization.",
+              "title": "Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization",
+              "html": "<p>[AAAI-27] Sarker, A., Sultan, R.I., Zhu, H., Zhu, D. and Khanduri, P. Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization.</p>",
+              "source": "https://dongxiaozhu.github.io/publications.html"
+            },
+            {
+              "tag": "li",
+              "text": "[NeurIPS-26] Sarker, A., Shah, N., Sultan, R.I., Jang, R., Zhu, D. and Khanduri, P. Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models.",
+              "title": "Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models",
+              "html": "<p>[NeurIPS-26] Sarker, A., Shah, N., Sultan, R.I., Jang, R., Zhu, D. and Khanduri, P. <a href=\"https://neurips.cc/virtual/2026/poster/139381\">Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models</a>.</p>",
+              "source": "https://neurips.cc/virtual/2026/poster/139381"
+            },
+            {
+              "tag": "li",
+              "text": "[Medical Physics-26] Li, C., Rusu, D.N., Sultan, R.I., Bagher-Ebadian, H., Doemer, A., Zhu, D., Parikh, P.J. and Thind, K. Cross-Fraction Prior Learning for Scalable Organ-at-Risk Segmentation in Abdominal MR-Guided Radiotherapy.",
+              "title": "Cross-Fraction Prior Learning for Scalable Organ-at-Risk Segmentation in Abdominal MR-Guided Radiotherapy",
+              "html": "<p>[Medical Physics-26] Li, C., Rusu, D.N., Sultan, R.I., Bagher-Ebadian, H., Doemer, A., Zhu, D., Parikh, P.J. and Thind, K. <a href=\"https://doi.org/10.1002/mp.70648\">Cross-Fraction Prior Learning for Scalable Organ-at-Risk Segmentation in Abdominal MR-Guided Radiotherapy</a>.</p>",
+              "source": "https://doi.org/10.1002/mp.70648"
+            },
+            {
+              "tag": "li",
+              "text": "[AIME-26] Mgboh, U., Sultan, R.I., Kim, J., Thind, K. and Zhu, D. Robustness of Transformer-Based Fluence Map Prediction Under Clinically Realistic Perturbations.",
+              "title": "Robustness of Transformer-Based Fluence Map Prediction Under Clinically Realistic Perturbations",
+              "html": "<p>[AIME-26] Mgboh, U., Sultan, R.I., Kim, J., Thind, K. and Zhu, D. <a href=\"https://link.springer.com/chapter/10.1007/978-3-032-30813-9_62\">Robustness of Transformer-Based Fluence Map Prediction Under Clinically Realistic Perturbations</a>.</p>",
+              "source": "https://link.springer.com/chapter/10.1007/978-3-032-30813-9_62"
             }
           ],
           "links": [

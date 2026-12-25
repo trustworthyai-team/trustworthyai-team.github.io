@@ -147,5 +147,11 @@
     "image": "assets/images/venue-medical-physics.webp",
     "sourcePage": "https://www.aapm.org/",
     "sourceAsset": "https://www.aapm.org/images/aapm_Q42014.png"
+  },
+  "AIME-2026": {
+    "name": "International Conference on Artificial Intelligence in Medicine 2026",
+    "image": "assets/images/venue-aime-2026.webp",
+    "sourcePage": "https://aime26.aimedicine.info/",
+    "sourceAsset": "https://aime26.aimedicine.info/wp-content/uploads/2025/10/logo-NEW-1024x343.png"
   }
 }
