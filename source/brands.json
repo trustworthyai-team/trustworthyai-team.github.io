@@ -147,11 +147,5 @@
     "image": "assets/images/venue-medical-physics.webp",
     "sourcePage": "https://www.aapm.org/",
     "sourceAsset": "https://www.aapm.org/images/aapm_Q42014.png"
-  },
-  "Preprint": {
-    "name": "arXiv preprint repository",
-    "image": "assets/images/venue-arxiv.webp",
-    "sourcePage": "https://info.arxiv.org/brand/logos.html",
-    "sourceAsset": "https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg"
   }
 }

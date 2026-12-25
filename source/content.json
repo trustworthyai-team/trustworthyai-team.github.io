@@ -2295,42 +2295,6 @@
           "paragraphs": [
             {
               "tag": "li",
-              "text": "[ICLR-27] Sultan, R.I., Zhou, X., Chowdhury, M.S.A., Li, C., Khanduri, P., Brocanelli, M. and Zhu, D. SpatialCORE: Confidence-Aware Grounded Spatial Reasoning in Large Vision–Language Models.",
-              "html": "<p>[ICLR-27] Sultan, R.I., Zhou, X., Chowdhury, M.S.A., Li, C., Khanduri, P., Brocanelli, M. and Zhu, D. <a href=\"https://arxiv.org/abs/2609.38716\">SpatialCORE: Confidence-Aware Grounded Spatial Reasoning in Large Vision–Language Models</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[ICLR-27] Sultan, R.I., Chowdhury, M.S.A., Zade, S.Z., Li, C., Khanduri, P., Brocanelli, M. and Zhu, D. Soft Spatial Reasoning.",
-              "html": "<p>[ICLR-27] Sultan, R.I., Chowdhury, M.S.A., Zade, S.Z., Li, C., Khanduri, P., Brocanelli, M. and Zhu, D. <a href=\"https://arxiv.org/abs/2609.38717\">Soft Spatial Reasoning</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[ICLR-27] Zade, S.Z., Zhou, X., Zhu, H., Roshani, M.A., Khanduri, P. and Zhu, D. Inference-Time Attention Manipulation.",
-              "html": "<p>[ICLR-27] Zade, S.Z., Zhou, X., Zhu, H., Roshani, M.A., Khanduri, P. and Zhu, D. <a href=\"https://openreview.net/forum?id=zMRdihOkqk\">Inference-Time Attention Manipulation</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[Preprint-26] Zhu, H., Zade, S.Z., Sultan, R.I., Pan, D., Ross, A. and Zhu, D. BOS Summary: The First Token Matters.",
-              "html": "<p>[Preprint-26] Zhu, H., Zade, S.Z., Sultan, R.I., Pan, D., Ross, A. and Zhu, D. <a href=\"https://arxiv.org/abs/2611.23508\">BOS Summary: The First Token Matters</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[Preprint-26] Zhu, H., Zade, S.Z., Sultan, R.I., Zhou, X. and Zhu, D. Beyond the Sink Token: Sink-Guided Key Editing in Vision-Language Models.",
-              "html": "<p>[Preprint-26] Zhu, H., Zade, S.Z., Sultan, R.I., Zhou, X. and Zhu, D. <a href=\"https://arxiv.org/abs/2611.23516\">Beyond the Sink Token: Sink-Guided Key Editing in Vision-Language Models</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
-              "text": "[Preprint-26] Zhou, X., Zade, S.Z. and Zhu, D. Alignment of LRMs via Counter-Aligned Few-Shot Conversation Exposure.",
-              "html": "<p>[Preprint-26] Zhou, X., Zade, S.Z. and Zhu, D. <a href=\"https://arxiv.org/abs/2609.27763\">Alignment of LRMs via Counter-Aligned Few-Shot Conversation Exposure</a>.</p>",
-              "source": "https://dongxiaozhu.github.io/publications.html"
-            },
-            {
-              "tag": "li",
               "text": "[NeurIPS-26] Zhou, X., Zade, S.Z., Sultan, R.I., Kotov, A. and Zhu, D. Towards Mitigating Deceptive Safety Alignment in Large Reasoning Models.",
               "html": "<p>[NeurIPS-26] Zhou, X., Zade, S.Z., Sultan, R.I., Kotov, A. and Zhu, D. <a href=\"https://arxiv.org/abs/2609.36254\">Towards Mitigating Deceptive Safety Alignment in Large Reasoning Models</a>.</p>",
               "source": "https://dongxiaozhu.github.io/publications.html"
