@@ -1,5 +1,158 @@
 [
   {
+    "date": "2026-12",
+    "kind": "Paper acceptance",
+    "title": "Three papers accepted at ICLR 2027",
+    "summary": "Rafi Ibn Sultan led two papers on spatial reasoning in vision-language models. Saleh Zare Zade led a third on attention manipulation at inference time.",
+    "url": "publications.html",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "December 2026 ICLR acceptance announcement and the three ICLR 2027 entries on the faculty publications page."
+  },
+  {
+    "date": "2026-11",
+    "kind": "Paper acceptance",
+    "title": "Two papers accepted at AAAI 2027",
+    "summary": "Chengyin Li led work on reliability-aware medical image segmentation. Aditi Sarker led work on reducing hallucinations in vision-language models.",
+    "url": "publications.html",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "November 2026 AAAI acceptance announcement and the two AAAI 2027 entries on the faculty publications page."
+  },
+  {
+    "date": "2026-11",
+    "kind": "Workshop",
+    "title": "Lab co-organizes a trustworthy ML workshop at IEEE SaTML 2027",
+    "summary": "Dongxiao Zhu is co-organizing the AdvML-Frontiers workshop on human-centered trustworthy machine learning on May 3, 2027, in Reykjavík, Iceland.",
+    "url": "https://advml-frontier.github.io/satml2027/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "November 2026 workshop announcement."
+  },
+  {
+    "date": "2026-11",
+    "kind": "Invited talk",
+    "title": "Invited talk on trustworthy AI at the University of Florida",
+    "summary": "Dongxiao Zhu’s talk covers model unlearning, reasoning, and grounded visual understanding.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "November 2026 University of Florida invited-talk announcement."
+  },
+  {
+    "date": "2026-10",
+    "kind": "Talk",
+    "title": "Director’s report at the AIDaS AI Symposium",
+    "summary": "Dongxiao Zhu gave the director’s report at Wayne State University’s October 30 symposium.",
+    "url": "https://aidas.wayne.edu/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "October 2026 Wayne State AIDaS symposium announcement."
+  },
+  {
+    "date": "2026-10",
+    "kind": "Professional service",
+    "title": "Dongxiao Zhu named ICML 2027 area chair",
+    "summary": "Dongxiao Zhu will help oversee peer review for ICML 2027.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "October 2026 ICML area chair announcement."
+  },
+  {
+    "date": "2026-10",
+    "kind": "Professional service",
+    "title": "Program committee roles at IEEE ICMLA and IEEE BigData",
+    "summary": "Dongxiao Zhu serves as program committee co-chair for IEEE ICMLA 2026 and vice co-chair for IEEE BigData 2026.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "October 2026 IEEE conference service announcement."
+  },
+  {
+    "date": "2026-10",
+    "kind": "Professional service",
+    "title": "Dongxiao Zhu serves on NSF CISE review panel",
+    "summary": "Dongxiao Zhu served on a review panel for the National Science Foundation’s Directorate for Computer and Information Science and Engineering.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "October 2026 NSF CISE review panel entry."
+  },
+  {
+    "date": "2026-09",
+    "kind": "Paper acceptance",
+    "title": "Two papers accepted at NeurIPS 2026",
+    "summary": "Xiangyu Zhou led work on deceptive safety alignment in reasoning models. Aditi Sarker led work on removing spurious correlations in vision-language models.",
+    "url": "publications.html",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "September 2026 NeurIPS acceptance announcement and the two NeurIPS 2026 entries on the faculty publications page."
+  },
+  {
+    "date": "2026-09",
+    "kind": "Workshop",
+    "title": "Lab co-organizes multi-agent security workshop at COLM 2026",
+    "summary": "Dongxiao Zhu helped organize the AdvML-Frontiers and CoTMA workshop on security risks in multi-agent AI systems.",
+    "url": "https://advml-frontier.github.io/past/colm2026/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "September 2026 COLM workshop announcement."
+  },
+  {
+    "date": "2026-09",
+    "kind": "Professional service",
+    "title": "Dongxiao Zhu named ICLR 2027 area chair",
+    "summary": "Dongxiao Zhu will help oversee peer review for ICLR 2027.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "September 2026 ICLR area chair announcement."
+  },
+  {
+    "date": "2026-08",
+    "kind": "Lab news",
+    "title": "Two PhD students join the lab",
+    "summary": "The lab welcomes Mahbub Islam Mahim and Shou-Tzu Han.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "August 2026 announcement naming both incoming PhD students."
+  },
+  {
+    "date": "2026-08",
+    "kind": "Paper acceptance",
+    "title": "Medical imaging papers accepted at BMVC and Medical Physics",
+    "summary": "Rafi Ibn Sultan led work on vision-language models for medical segmentation and on 3D segmentation of the left anterior descending artery.",
+    "url": "publications.html",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "August 2026 announcement of two AI4Science paper acceptances."
+  },
+  {
+    "date": "2026-07",
+    "kind": "Lab milestone",
+    "title": "Ujunwa Mgboh defends PhD thesis",
+    "summary": "Ujunwa Mgboh successfully defended her dissertation and is joining the University of Wisconsin–Green Bay as a tenure-track assistant professor.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "July 2026 thesis defense and faculty appointment announcement."
+  },
+  {
+    "date": "2026-07",
+    "kind": "Grant announcement",
+    "title": "Rocket Community Fund backs AI Fellowship and Tech Ramp",
+    "summary": "The Rocket Community Fund awarded $550,000 to support the AI Fellowship Program and Tech Ramp.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "July 2026 combined award announcement for the AI Fellowship and Tech Ramp programs."
+  },
+  {
+    "date": "2026-07",
+    "kind": "Professional service",
+    "title": "Dongxiao Zhu joins the AAAI 2027 Senior Program Committee",
+    "summary": "Dongxiao Zhu will serve on the conference’s Senior Program Committee.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "July 2026 AAAI service announcement."
+  },
+  {
+    "date": "2026-06",
+    "kind": "Professional service",
+    "title": "Dongxiao Zhu serves on NIH clinical informatics study section",
+    "summary": "Dongxiao Zhu served on the Clinical Informatics and Digital Health Study Section.",
+    "url": "https://dongxiaozhu.github.io/",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "June 2026 NIH study section entry."
+  },
+  {
     "date": "2026-06",
     "kind": "Funding recommendation",
     "title": "AI mentoring for student veterans",
@@ -7,6 +160,42 @@
     "url": "https://dongxiaozhu.github.io/",
     "source": "https://dongxiaozhu.github.io/",
     "evidence": "June 2026 entry: proposal recommended for funding. The original lab page and faculty archive report different amounts; the shortened update omits the amount."
+  },
+  {
+    "date": "2026-05",
+    "kind": "Paper acceptance",
+    "title": "Adversarial in-context learning paper accepted at ECML 2026",
+    "summary": "Xiangyu Zhou and collaborators study how adversarial examples in a prompt can influence a language model’s predictions.",
+    "url": "https://doi.org/10.1007/978-3-032-37673-2_13",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "May 2026 ECML acceptance announcement."
+  },
+  {
+    "date": "2026-05",
+    "kind": "Award",
+    "title": "Dongxiao Zhu receives ICML 2026 Gold Reviewer Award",
+    "summary": "The conference recognized Dongxiao Zhu for his peer-review contributions.",
+    "url": "https://icml.cc/Conferences/2026",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "May 2026 ICML Gold Reviewer Award announcement."
+  },
+  {
+    "date": "2026-05",
+    "kind": "Paper acceptance",
+    "title": "Federated compositional optimization paper accepted at TMLR",
+    "summary": "Prashant Khanduri and collaborators develop and analyze algorithms for compositional optimization in federated learning.",
+    "url": "https://openreview.net/forum?id=4uRlbSNevR",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "May 2026 TMLR acceptance announcement."
+  },
+  {
+    "date": "2026-04",
+    "kind": "Paper acceptance",
+    "title": "Radiotherapy robustness paper accepted at AIME 2026",
+    "summary": "Ujunwa Mgboh led a study on how clinically realistic changes affect transformer-based fluence map predictions.",
+    "url": "https://arxiv.org/abs/2605.00904",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "April 2026 AIME acceptance announcement."
   },
   {
     "date": "2026-04",
