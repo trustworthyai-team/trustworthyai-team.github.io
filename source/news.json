@@ -31,7 +31,7 @@
     "kind": "Paper acceptance",
     "title": "WalkGPT accepted at CVPR 2026",
     "summary": "Rafi Ibn Sultan’s first-authored paper combines vision, language, depth, and segmentation to support pedestrian navigation.",
-    "url": "https://github.com/rafiibnsultan/WalkGPT/",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ibn_Sultan_WalkGPT_Grounded_Vision-Language_Conversation_with_Depth-Aware_Segmentation_for_Pedestrian_Navigation_CVPR_2026_paper.html",
     "source": "https://dongxiaozhu.github.io/",
     "evidence": "February 2026 WalkGPT acceptance entry."
   },
@@ -49,7 +49,7 @@
     "kind": "Oral paper acceptance",
     "title": "Token-selective unlearning at AAAI 2026",
     "summary": "Xiangyu Zhou’s first-authored paper, “Not All Tokens Are Meant to Be Forgotten,” was accepted for an oral presentation.",
-    "url": "https://arxiv.org/abs/2506.03142",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41156",
     "source": "https://dongxiaozhu.github.io/",
     "evidence": "November 2025 AAAI oral acceptance entry; the conference year is 2026."
   },
@@ -142,5 +142,93 @@
     "url": "https://reporter.nih.gov/search/36NiNjad1UOcKxBGGwj_zg/projects",
     "source": "https://dongxiaozhu.github.io/",
     "evidence": "December 2022 R33 grant announcement; distinct from the January 2023 project start in the funding list."
+  },
+  {
+    "id": "iclr-2027-acceptances",
+    "date": "2026-12",
+    "kind": "Paper acceptance",
+    "title": "Three lab papers accepted at ICLR 2027",
+    "summary": "Rafi Ibn Sultan led two studies on spatial reasoning in vision-language models. Saleh Zare Zade led a third on inference-time attention.",
+    "url": "publications.html",
+    "brand": "ICLR",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "December 2026 acceptance announcement names the two lab first authors."
+  },
+  {
+    "id": "satml-2027-workshop",
+    "date": "2026-11",
+    "kind": "Workshop",
+    "title": "AdvML-Frontiers workshop at IEEE SaTML 2027",
+    "summary": "Dongxiao Zhu is co-organizing the May 3 workshop in Reykjavík on machine learning security and privacy risks that affect people.",
+    "url": "https://advml-frontier.github.io/satml2027/",
+    "brand": "Wayne State",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "November 2026 announcement; the workshop site confirms the organizer and event date."
+  },
+  {
+    "id": "neurips-2026-safety-alignment",
+    "date": "2026-09",
+    "kind": "Paper acceptance",
+    "title": "Deceptive safety alignment paper accepted at NeurIPS 2026",
+    "summary": "Xiangyu Zhou led the lab’s study of deceptive safety alignment in large reasoning models.",
+    "url": "https://neurips.cc/virtual/2026/poster/155333",
+    "brand": "NeurIPS",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "September 2026 acceptance announcement and official NeurIPS poster listing."
+  },
+  {
+    "id": "medical-imaging-bmvc-medical-physics-2026",
+    "date": "2026-08",
+    "kind": "Paper acceptance",
+    "title": "Lab papers accepted at BMVC 2026 and Medical Physics",
+    "summary": "Rafi Ibn Sultan led MedPlex, a study of clinically grounded image segmentation, and a study on 3D segmentation of the left anterior descending artery.",
+    "url": "publications.html",
+    "brand": "BMVC",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "August 2026 announcement matches the BMVC proceedings and Medical Physics article."
+  },
+  {
+    "id": "fall-2026-phd-students",
+    "date": "2026-08",
+    "kind": "Lab milestone",
+    "title": "Two PhD students join the lab",
+    "summary": "Mahbub Islam Mahim and Shou-Tzu Han joined the Trustworthy AI Lab at Wayne State in fall 2026.",
+    "url": "people.html",
+    "brand": "Wayne State",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "August 2026 announcement and current lab roster name both incoming students."
+  },
+  {
+    "id": "ujunwa-mgboh-phd-defense",
+    "date": "2026-07",
+    "kind": "Lab milestone",
+    "title": "Ujunwa Mgboh defends her PhD",
+    "summary": "Ujunwa Mgboh completed her doctorate at Wayne State and joined the University of Wisconsin–Green Bay as an assistant professor.",
+    "url": "https://www.uwgb.edu/software-engineering/contact/",
+    "brand": "Wayne State",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "July 2026 defense announcement; UW–Green Bay lists Mgboh as an assistant professor."
+  },
+  {
+    "id": "applied-ai-fellowship-rocket-funding",
+    "date": "2026-07-23",
+    "kind": "Grant announcement",
+    "title": "Rocket Community Fund backs applied AI training",
+    "summary": "A three-year, $550,000 grant supports Wayne State’s Applied AI Fellowship, co-developed by Dongxiao Zhu, and its Tech On-Ramps program.",
+    "url": "https://www.rocketcommunityfund.org/2026/07/23/rocket-community-fund-provides-550000-grant-to-expand-wayne-state-programs-focused-on-careers-in-technology/",
+    "brand": "Wayne State",
+    "source": "https://www.rocketcommunityfund.org/2026/07/23/rocket-community-fund-provides-550000-grant-to-expand-wayne-state-programs-focused-on-careers-in-technology/",
+    "evidence": "July 23, 2026 funder announcement confirms the combined award and official program names."
+  },
+  {
+    "id": "ecml-2026-adversarial-in-context-learning",
+    "date": "2026-05",
+    "kind": "Paper acceptance",
+    "title": "Adversarial in-context learning paper accepted at ECML PKDD 2026",
+    "summary": "Xiangyu Zhou led work examining how examples in a prompt can influence language model predictions.",
+    "url": "https://doi.org/10.1007/978-3-032-37673-2_13",
+    "brand": "ECML",
+    "source": "https://dongxiaozhu.github.io/",
+    "evidence": "May 2026 acceptance announcement; Springer DOI metadata identifies Zhou as first author."
   }
 ]
